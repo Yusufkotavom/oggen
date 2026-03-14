@@ -129,7 +129,7 @@ export async function GET(req: NextRequest) {
 
 | Package | Version |
 |---------|---------|
-| Next.js | 15.x |
+| Next.js | 16.x |
 | @vercel/og | 0.6.x |
 | React | 19.x |
 | Tailwind CSS | 4.x |
