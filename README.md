@@ -1,3 +1,5 @@
+![CI](https://github.com/omitsu-dev/ogp-generator/actions/workflows/ci.yml/badge.svg)
+
 # ogp-generator
 
 Dynamic OGP (Open Graph Protocol) image generation API with `@vercel/og`. Runs on Edge Runtime for fast, globally distributed image generation.
